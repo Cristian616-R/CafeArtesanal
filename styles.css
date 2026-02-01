@@ -1,0 +1,182 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #3e2f23;
+}
+
+header {
+    background-color: #6f4e37;
+    color: #fff;
+    padding: 15px 0;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header a.nav-link.text-secondary {
+    color: #d9c1a5 !important;
+}
+
+header a.nav-link:hover {
+    color: #f5deb3 !important;
+}
+
+header .btn-outline-light {
+    border-color: #f5deb3;
+    color: #f5deb3;
+}
+
+header .btn-outline-light:hover {
+    background-color: #f5deb3;
+    color: #6f4e37;
+}
+
+header .btn-warning {
+    background-color: #d9a066;
+    border-color: #d9a066;
+    color: #fff;
+}
+
+header .btn-warning:hover {
+    background-color: #b87a44;
+    border-color: #b87a44;
+}
+
+
+section.py-5.text-center.container {
+    background-color: #d9a066;
+    color: #fff;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    border-radius: 10px;
+   
+}
+
+section.py-5.text-center.container h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+section.py-5.text-center.container p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+section.py-5.text-center.container a.btn-primary {
+    background-color: #6f4e37; 
+    border-color: #6f4e37;
+    color: #fff;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border-radius: 25px;
+}
+
+section.py-5.text-center.container a.btn-primary:hover {
+    background-color: #593822;
+    border-color: #593822;
+}
+
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fffaf0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #4b2e1f;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.card-text {
+    color: #6f4e37;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    display: inline-block;
+    font-weight: bold;
+    background-color: #d9a066;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.price:hover {
+    background-color: #b87a44;
+}
+
+
+footer {
+    background-color: #6f4e37;
+    color: #f5deb3;
+    padding: 20px 0;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+}
+
+footer a {
+    color: #f5deb3;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #d9a066;
+}
+
+footer ul.list-inline {
+    padding-left: 0;
+    list-style: none;
+    margin: 10px 0 0 0;
+}
+
+
+@media (max-width: 768px) {
+    section.py-5.text-center.container h1 {
+        font-size: 2rem;
+    }
+
+    section.py-5.text-center.container p {
+        font-size: 1rem;
+    }
+
+    .card-img-top {
+        height: 180px;
+    }
+
+    .price {
+        font-size: 0.85rem;
+    }
+}
+
